@@ -8,7 +8,7 @@ the target website. You must make your program generate a QR code that takes som
 
 This project includes professional development practices including:
 - **Code formatting** with Black
-- **Linting** with Flake8 
+- **Linting** with Flake8
 - **Type checking** with MyPy
 - **Testing** with Pytest (98% coverage)
 - **Proper project configuration** with pyproject.toml
@@ -16,7 +16,7 @@ This project includes professional development practices including:
 ## Setup
 1.  Goto Docker.com and Install docker - [https://www.docker.com/get-started/](here)
 2.  Signup for your own Docker account
-3.  Install Python dependencies: `pip install -r requirements.txt` 
+3.  Install Python dependencies: `pip install -r requirements.txt`
 
 ## Local Development
 
@@ -25,7 +25,7 @@ This project includes professional development practices including:
 # Generate QR code with default URL
 python main.py
 
-# Generate QR code with custom URL  
+# Generate QR code with custom URL
 python main.py --url https://github.com/yourusername
 ```
 
@@ -51,11 +51,11 @@ python -m pytest --cov=main --cov-report=term-missing
 
 1. Add the QR code image that links to your own GitHub homepage that you generate to the readme.md file, so that it appears below.
 
-PUT YOUR QR CODE IMAGE HERE
+![QR to my Github](qr_codes/jn-github-qr.png)
 
 2.  Add an image of viewing the log of successfully creating the QR code below.
 
-PUT YOUR LOG IMAGE HERE
+! [QR generator logs](docs/qr-logs.png)
 ## Lesson Video
 
 1.  [Scaling and Backend Software Engineering](https://youtu.be/v3LxCmYQVS4)
